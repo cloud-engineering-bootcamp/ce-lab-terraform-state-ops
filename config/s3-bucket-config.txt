@@ -1,0 +1,6 @@
+Managed Bucket: state-ops-managed-bucket-maryamahmadi
+Example1 Bucket: state-ops-example1-maryamahmadi
+Example2 Bucket: state-ops-example2-maryamahmadi
+Imported Bucket: state-ops-unmanaged-maryamahmadi
+
+
