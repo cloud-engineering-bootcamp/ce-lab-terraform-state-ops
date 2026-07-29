@@ -5,3 +5,4 @@
 .terraform.lock.hcl
 *.tfvars
 !terraform.tfvars.example
+state-backup.jsongit
