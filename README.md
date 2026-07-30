@@ -2,8 +2,8 @@
 
 **Repository:** [https://github.com/cloud-engineering-bootcamp/ce-lab-terraform-state-ops](https://github.com/cloud-engineering-bootcamp/ce-lab-terraform-state-ops)
 
-**Activity Type:** Individual  
-**Estimated Time:** 45-60 minutes  
+**Activity Type:** Individual
+**Estimated Time:** 45-60 minutes
 **Submission:** GitHub Repository
 
 ## Learning Objectives
@@ -30,6 +30,7 @@ State management is critical for Terraform operations. Resources drift from conf
 ## Your Task
 
 **What you'll practice:**
+
 - Inspecting state with `terraform state list` and `show`
 - Handling state drift with `terraform refresh`
 - Importing existing resources
@@ -340,6 +341,7 @@ terraform force-unlock <lock_id>
 **Problem:** Imported resource, but plan wants to create it.
 
 **Solution:**
+
 ```bash
 # Ensure resource address matches exactly
 terraform state list
@@ -353,6 +355,7 @@ terraform state list
 **Problem:** Resources differ from configuration.
 
 **Solution:**
+
 ```bash
 # Option 1: Update configuration to match reality
 # Edit main.tf
@@ -364,11 +367,13 @@ terraform apply
 ### Issue 3: Cannot Remove Resource
 
 **Error:**
+
 ```
 Error: Error removing resource: resource has dependencies
 ```
 
 **Solution:**
+
 ```bash
 # Remove dependents first
 terraform state rm <dependent_resource>
@@ -459,36 +464,39 @@ terraform force-unlock <lock_id>        # Force unlock
 ## Bonus Challenges
 
 ### Challenge 1: Batch Operations
+
 Write script to import multiple resources at once.
 
 ### Challenge 2: State Migration
+
 Move resources between two separate state files.
 
 ### Challenge 3: State Recovery
+
 Practice recovering from corrupted state using versions.
 
 ---
 
 ## Grading Rubric (100 points)
 
-| Criteria | Points |
-|----------|--------|
-| State inspection commands | 15 |
-| Import existing resource | 20 |
-| Handle state drift | 20 |
-| Move resources in state | 20 |
-| Remove resources safely | 15 |
-| Documentation | 10 |
+| Criteria                  | Points |
+| ------------------------- | ------ |
+| State inspection commands | 15     |
+| Import existing resource  | 20     |
+| Handle state drift        | 20     |
+| Move resources in state   | 20     |
+| Remove resources safely   | 15     |
+| Documentation             | 10     |
 
 ---
 
 ## Key Takeaways
 
-✅ **State list/show** - Inspect current state  
-✅ **Import** - Bring existing resources under management  
-✅ **Refresh** - Detect and handle drift  
-✅ **Move** - Rename without recreating  
-✅ **Remove** - Stop managing without destroying  
+✅ **State list/show** - Inspect current state
+✅ **Import** - Bring existing resources under management
+✅ **Refresh** - Detect and handle drift
+✅ **Move** - Rename without recreating
+✅ **Remove** - Stop managing without destroying
 ✅ **Backup** - Always backup before manual operations
 
 ---
